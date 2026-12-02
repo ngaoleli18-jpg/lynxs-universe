@@ -1,0 +1,958 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b0b0f;
+    color: #f5f5f5;
+    font-family: 'Inter', sans-serif;
+}
+
+.app-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 35px;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #24242b;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #ff526b;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #9999a5;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #ff526b;
+}
+
+.status {
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #aaa;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #39d98a;
+    border-radius: 50%;
+    margin-right: 6px;
+}
+
+/* HERO */
+
+.hero {
+    margin-top: 45px;
+    min-height: 340px;
+    padding: 55px;
+    border-radius: 20px;
+    background: linear-gradient(120deg, #211016, #17121c, #101015);
+    border: 1px solid #38202a;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.eyebrow {
+    font-size: 10px;
+    color: #ff647a;
+    letter-spacing: 2px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    font-size: 40px;
+}
+
+.hero-description {
+    color: #aaa6b1;
+    line-height: 1.8;
+    max-width: 420px;
+    font-size: 14px;
+}
+
+.main-button {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 14px 22px;
+    background: #ff526b;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background: #e83e58;
+    transform: translateY(-3px);
+}
+
+.hero-decoration {
+    position: absolute;
+    right: 70px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 300px;
+    font-weight: 800;
+    color: rgba(255, 82, 107, 0.06);
+}
+
+/* MOTIVATION */
+
+.motivation {
+    margin-top: 30px;
+    padding: 25px 30px;
+    background: #15151c;
+    border: 1px solid #292933;
+    border-radius: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.motivation .eyebrow {
+    margin-bottom: 10px;
+}
+
+.motivation h2 {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+#motivation-button {
+    width: 42px;
+    height: 42px;
+    border: 1px solid #49303a;
+    border-radius: 10px;
+    color: #ff647a;
+    background: #24151d;
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#motivation-button:hover {
+    transform: rotate(180deg);
+}
+
+/* SECTION HEADINGS */
+
+.section-heading {
+    margin: 55px 0 25px;
+}
+
+.section-heading h2 {
+    font-size: 25px;
+}
+
+/* FEATURE CARDS */
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.feature-card {
+    padding: 30px;
+    min-height: 265px;
+    border-radius: 16px;
+    border: 1px solid #30252e;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    border-color: #ff526b;
+}
+
+.gym-card {
+    background: linear-gradient(140deg, #251319, #151217);
+}
+
+.drama-card {
+    background: linear-gradient(140deg, #1e172b, #14131b);
+    border-color: #30263c;
+}
+
+.card-icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.card-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #ff647a;
+    margin-bottom: 12px;
+}
+
+.drama-card .card-label {
+    color: #c49aff;
+}
+
+.feature-card h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.feature-card > p:not(.card-label) {
+    color: #aaa6b1;
+    font-size: 13px;
+    line-height: 1.7;
+    max-width: 300px;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    padding-top: 25px;
+    font-size: 10px;
+    color: #aaa;
+    letter-spacing: 1px;
+}
+
+.card-footer a {
+    text-decoration: none;
+    color: #ff647a;
+    font-weight: 700;
+}
+
+/* QUOTE */
+
+.quote-section {
+    margin: 50px 0;
+    padding: 35px;
+    text-align: center;
+    background: #15151c;
+    border-radius: 14px;
+}
+
+.quote-section h2 {
+    font-size: 24px;
+    line-height: 1.6;
+}
+
+.quote-section h2 span {
+    display: block;
+    color: #ff647a;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid #24242b;
+    padding: 25px 0;
+    display: flex;
+    justify-content: space-between;
+    color: #777782;
+    font-size: 11px;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .app-container {
+        padding: 0 18px;
+    }
+
+    .navbar {
+        height: auto;
+        min-height: 75px;
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 18px 0;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .hero {
+        padding: 35px 25px;
+        min-height: 300px;
+    }
+
+    .hero-decoration {
+        right: 5px;
+        font-size: 200px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .motivation {
+        padding: 20px;
+    }
+
+    .motivation h2 {
+        font-size: 14px;
+    }
+
+    .quote-section h2 {
+        font-size: 19px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+/* TRAINING ARC DASHBOARD */
+
+.training-dashboard {
+    margin-top: 65px;
+    scroll-margin-top: 25px;
+}
+
+.dashboard-subtitle {
+    color: #9999a5;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.stat-card {
+    background: #17151b;
+    border: 1px solid #30232d;
+    border-radius: 14px;
+    padding: 24px;
+}
+
+.stat-card span {
+    font-size: 25px;
+}
+
+.stat-card h3 {
+    font-size: 30px;
+    margin: 12px 0 5px;
+}
+
+.stat-card p {
+    font-size: 10px;
+    color: #ff647a;
+    letter-spacing: 1px;
+}
+
+.training-panel,
+.checkin-panel,
+.achievements-panel {
+    background: #15151c;
+    border: 1px solid #30252e;
+    border-radius: 15px;
+    padding: 28px;
+    margin-bottom: 20px;
+}
+
+.panel-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.panel-heading h3,
+.achievements-panel h3 {
+    font-size: 20px;
+}
+
+.level-badge {
+    background: #321722;
+    color: #ff647a;
+    padding: 9px 13px;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin: 25px 0 10px;
+    font-size: 12px;
+    color: #bbb;
+}
+
+.progress-track {
+    width: 100%;
+    height: 12px;
+    background: #303039;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #ff526b, #ff9a76);
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+.progress-note {
+    color: #888;
+    font-size: 11px;
+    margin-top: 13px;
+}
+
+.checkin-panel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.checkin-panel h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.checkin-panel p:not(.eyebrow) {
+    font-size: 12px;
+    color: #999;
+}
+
+.checkin-button {
+    padding: 14px 18px;
+    background: #ff526b;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 11px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.checkin-button:hover {
+    background: #e83e58;
+    transform: translateY(-2px);
+}
+
+.checkin-button:disabled {
+    background: #33313a;
+    color: #aaa;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-top: 22px;
+}
+
+.achievement {
+    background: #201d25;
+    border: 1px solid #39303c;
+    border-radius: 12px;
+    padding: 18px 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.achievement span {
+    font-size: 27px;
+}
+
+.achievement h4 {
+    font-size: 12px;
+    margin: 12px 0 7px;
+}
+
+.achievement p {
+    color: #999;
+    font-size: 10px;
+}
+
+.achievement.locked {
+    opacity: 0.4;
+    filter: grayscale(1);
+}
+
+.achievement.unlocked {
+    border-color: #ff647a;
+    background: #2b1720;
+}
+
+@media (max-width: 700px) {
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .checkin-panel {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .achievement-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .training-panel,
+    .checkin-panel,
+    .achievements-panel {
+        padding: 20px;
+    }
+
+}
+
+/* =================================
+   DRAMA THEATRE
+================================= */
+
+.drama-dashboard {
+    margin-top: 70px;
+    scroll-margin-top: 25px;
+}
+
+.drama-intro {
+    background: linear-gradient(120deg, #241a35, #17141f);
+    border: 1px solid #42304f;
+    border-radius: 15px;
+    padding: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.theatre-icon {
+    font-size: 35px;
+}
+
+.drama-intro h3 {
+    font-size: 21px;
+    margin: 12px 0;
+}
+
+.drama-intro p {
+    font-size: 12px;
+    color: #aaa3b8;
+    line-height: 1.7;
+}
+
+.episode-counter {
+    min-width: 100px;
+    text-align: center;
+    padding: 18px;
+    background: #30223e;
+    border-radius: 12px;
+}
+
+.episode-counter span {
+    font-size: 32px;
+    font-weight: 800;
+    color: #d2a4ff;
+}
+
+.episode-counter p {
+    font-size: 9px;
+    letter-spacing: 1px;
+    margin-top: 5px;
+}
+
+.drama-form-panel,
+.episode-archive {
+    background: #15151c;
+    border: 1px solid #30263b;
+    border-radius: 15px;
+    padding: 28px;
+    margin-bottom: 22px;
+}
+
+.drama-form-panel h3,
+.episode-archive h3 {
+    font-size: 19px;
+    margin-bottom: 22px;
+}
+
+#drama-form {
+    display: flex;
+    flex-direction: column;
+}
+
+#drama-form label {
+    color: #c7b8d9;
+    font-size: 12px;
+    font-weight: 600;
+    margin: 15px 0 9px;
+}
+
+#drama-form input,
+#drama-form select,
+#drama-form textarea {
+    width: 100%;
+    padding: 13px;
+    border-radius: 8px;
+    background: #22212a;
+    border: 1px solid #403447;
+    color: white;
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+}
+
+#drama-form input:focus,
+#drama-form select:focus,
+#drama-form textarea:focus {
+    border-color: #bd88f5;
+}
+
+#drama-form textarea {
+    resize: vertical;
+}
+
+.drama-submit {
+    margin-top: 22px;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #a56bdb;
+    color: white;
+    font-weight: 800;
+    font-size: 11px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.drama-submit:hover {
+    background: #9055c8;
+    transform: translateY(-2px);
+}
+
+.archive-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.archive-label {
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: #c49aff;
+}
+
+.empty-episodes {
+    text-align: center;
+    padding: 40px 15px;
+    background: #1b1922;
+    border-radius: 12px;
+}
+
+.empty-episodes span {
+    font-size: 35px;
+}
+
+.empty-episodes h3 {
+    margin: 15px 0 8px;
+    font-size: 16px;
+}
+
+.empty-episodes p {
+    color: #999;
+    font-size: 12px;
+}
+
+.episode-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.episode-card {
+    background: #211d29;
+    border: 1px solid #40334b;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.episode-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.episode-top h4 {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.episode-category {
+    display: inline-block;
+    color: #d2a4ff;
+    font-size: 10px;
+    background: #352642;
+    padding: 6px 9px;
+    border-radius: 6px;
+    margin-top: 9px;
+}
+
+.episode-rating {
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+.episode-commentary {
+    color: #bbb4c4;
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 16px 0;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.episode-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border-top: 1px solid #3a3042;
+    padding-top: 12px;
+}
+
+.episode-date {
+    font-size: 10px;
+    color: #898291;
+}
+
+.delete-episode {
+    background: transparent;
+    border: 1px solid #70404a;
+    color: #ff8493;
+    padding: 7px 10px;
+    border-radius: 6px;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.delete-episode:hover {
+    background: #47232c;
+}
+
+@media (max-width: 700px) {
+
+    .drama-intro {
+        padding: 20px;
+    }
+
+    .episode-counter {
+        min-width: 75px;
+        padding: 12px;
+    }
+
+    .drama-form-panel,
+    .episode-archive {
+        padding: 20px;
+    }
+
+    .archive-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .episode-top {
+        flex-direction: column;
+    }
+
+}
+
+/* SECRET MESSAGE */
+
+.secret-section {
+    margin-top: 25px;
+    padding: 35px;
+    border: 1px solid #49303e;
+    border-radius: 16px;
+    background: linear-gradient(120deg, #25151f, #19141e);
+    text-align: center;
+}
+
+.secret-icon {
+    font-size: 35px;
+}
+
+.secret-content > .eyebrow {
+    margin-top: 15px;
+}
+
+.secret-content h2 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.secret-content > p:not(.eyebrow) {
+    color: #aaa6b1;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.secret-button {
+    margin-top: 22px;
+    padding: 14px 20px;
+    background: #ff526b;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.secret-button:hover {
+    background: #e83e58;
+    transform: scale(1.04);
+}
+
+#secret-message {
+    max-width: 450px;
+    margin: 25px auto 0;
+    padding: 25px;
+    background: #211821;
+    border: 1px solid #593346;
+    border-radius: 12px;
+    animation: messageReveal 0.5s ease;
+}
+
+#secret-message h3 {
+    color: #ff8493;
+    margin-bottom: 15px;
+}
+
+#secret-message p {
+    color: #d1c5d0;
+    font-size: 13px;
+    line-height: 2;
+    white-space: pre-line;
+}
+
+@keyframes messageReveal {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ENTRANCE ANIMATIONS */
+
+.hero,
+.motivation,
+.feature-card,
+.training-panel,
+.checkin-panel,
+.drama-form-panel,
+.episode-archive {
+    animation: fadeUp 0.7s ease both;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+@media (max-width: 700px) {
+    .secret-section {
+        padding: 25px 18px;
+    }
+
+    .secret-content h2 {
+        font-size: 19px;
+    }
+}

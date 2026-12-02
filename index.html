@@ -1,0 +1,394 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lynx's Universe 🖤</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <header class="navbar">
+            <div class="logo">LYNX<span>.</span></div>
+
+            <nav>
+                <a href="#home" class="active">Home</a>
+                <a href="#training-arc">Training Arc</a>
+                <a href="#drama-theatre">Drama Theatre</a>
+            </nav>
+
+            <div class="status">
+                <span class="status-dot"></span> ONLINE
+            </div>
+        </header>
+
+        <main id="home">
+
+            <section class="hero">
+                <div class="hero-content">
+                    <p class="eyebrow">WELCOME TO YOUR LITTLE UNIVERSE</p>
+
+                    <h1>Hey, Lynx <span>🖤</span></h1>
+
+                    <p class="hero-description">
+                        Your gym journey, your daily chaos,
+                        and everything in between.
+                    </p>
+
+                    <a href="#training-arc" class="main-button">
+                        Enter your universe →
+                    </a>
+                </div>
+
+                <div class="hero-decoration">L</div>
+            </section>
+
+            <section class="motivation">
+
+<!-- A LITTLE SURPRISE -->
+
+<section class="secret-section">
+
+    <div class="secret-content">
+        <span class="secret-icon">💌</span>
+
+        <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+
+        <h2>Not everything here is about the gym. 😭</h2>
+
+        <p>
+            Sometimes you deserve a little reminder
+            that someone appreciates your existence.
+        </p>
+
+        <button id="secret-button" class="secret-button"
+                aria-expanded="false">
+            OPEN YOUR LITTLE SURPRISE ♡
+        </button>
+
+        <div id="secret-message" hidden>
+            <h3>Hey, Lynx. 🖤</h3>
+
+            <p>
+                Just wanted to make you something
+                that's as chaotic and entertaining
+                as your stories.
+
+                Keep chasing those biceps,
+                keep being yourself,
+                and never run out of popcorn. 😭
+
+                — Your friend
+            </p>
+        </div>
+    </div>
+
+</section>
+
+                <div>
+                    <p class="eyebrow">TODAY'S REMINDER</p>
+                    <h2 id="motivation-text">
+                        Trust the process. Fear the biceps. 😭
+                    </h2>
+                </div>
+
+                <button id="motivation-button" aria-label="Get another motivation">
+                    <span>↻</span>
+                </button>
+            </section>
+
+            <section class="section-heading">
+                <div>
+                    <p class="eyebrow">YOUR PERSONAL SPACE</p>
+                    <h2>Explore your universe</h2>
+                </div>
+            </section>
+
+            <section class="feature-grid">
+
+                <article class="feature-card gym-card" id="training">
+                    <div class="card-icon">💪</div>
+
+                    <p class="card-label">01 / FITNESS</p>
+
+                    <h3>Training Arc</h3>
+
+                    <p>
+                        Six months away? Doesn't matter.
+                        The comeback starts here.
+                    </p>
+
+                    <div class="card-footer">
+                        <span>BICEPS LOADING...</span>
+                        <a href="#training-arc">EXPLORE ↗</a>
+                    </div>
+                </article>
+
+                <article class="feature-card drama-card" id="drama">
+                    <div class="card-icon">🍿</div>
+
+                    <p class="card-label">02 / ENTERTAINMENT</p>
+
+                    <h3>Drama Theatre</h3>
+
+                    <p>
+                        Front-row seats to everybody else's
+                        questionable decisions.
+                    </p>
+
+                    <div class="card-footer">
+                        <span>100% INVESTED</span>
+                        <a href="#drama-theatre">EXPLORE ↗</a>
+                    </div>
+                </article>
+
+            </section>
+
+
+<!-- TRAINING ARC DASHBOARD -->
+
+<section class="training-dashboard" id="training-arc">
+
+    <div class="section-heading">
+        <p class="eyebrow">01 / THE COMEBACK</p>
+        <h2>Training Arc 💪</h2>
+        <p class="dashboard-subtitle">
+            Six months away. One comeback. Unlimited biceps ambitions.
+        </p>
+    </div>
+
+    <div class="stats-grid">
+
+        <div class="stat-card">
+            <span>🏋️</span>
+            <h3 id="total-sessions">0</h3>
+            <p>GYM SESSIONS</p>
+        </div>
+
+        <div class="stat-card">
+            <span>🔥</span>
+            <h3 id="current-streak">0</h3>
+            <p>DAY STREAK</p>
+        </div>
+
+        <div class="stat-card">
+            <span>⭐</span>
+            <h3 id="total-xp">0</h3>
+            <p>TOTAL XP</p>
+        </div>
+
+    </div>
+
+    <div class="training-panel">
+
+        <div class="panel-heading">
+            <div>
+                <p class="eyebrow">YOUR PROGRESS</p>
+                <h3>Biceps Training Arc</h3>
+            </div>
+
+            <span class="level-badge" id="level-badge">
+                LEVEL 1
+            </span>
+        </div>
+
+        <div class="progress-info">
+            <span id="level-name">Rookie Era</span>
+            <span id="xp-progress">0 / 60 XP</span>
+        </div>
+
+        <div class="progress-track">
+            <div class="progress-fill" id="xp-bar"></div>
+        </div>
+
+        <p class="progress-note">
+            Every gym check-in brings you closer to the next level. 😭
+        </p>
+
+    </div>
+
+    <div class="checkin-panel">
+
+        <div>
+            <p class="eyebrow">DAILY CHECK-IN</p>
+            <h3>Did you survive the gym today?</h3>
+            <p id="checkin-message">
+                Your comeback story is waiting.
+            </p>
+        </div>
+
+        <button id="checkin-button" class="checkin-button">
+            + LOG TODAY'S WORKOUT
+        </button>
+
+    </div>
+
+    <div class="achievements-panel">
+
+        <p class="eyebrow">YOUR TROPHY CABINET</p>
+        <h3>Achievements 🏆</h3>
+
+        <div class="achievement-grid">
+
+            <div class="achievement locked" id="badge-1">
+                <span>🌱</span>
+                <h4>First Rep</h4>
+                <p>Complete 1 session</p>
+            </div>
+
+            <div class="achievement locked" id="badge-3">
+                <span>💪</span>
+                <h4>Getting Serious</h4>
+                <p>Complete 3 sessions</p>
+            </div>
+
+            <div class="achievement locked" id="badge-7">
+                <span>🔥</span>
+                <h4>Gym Regular</h4>
+                <p>Complete 7 sessions</p>
+            </div>
+
+            <div class="achievement locked" id="badge-14">
+                <span>👑</span>
+                <h4>Biceps Royalty</h4>
+                <p>Complete 14 sessions</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- DRAMA THEATRE -->
+
+<section class="drama-dashboard" id="drama-theatre">
+
+    <div class="section-heading">
+        <p class="eyebrow">02 / THE ENTERTAINMENT DEPARTMENT</p>
+        <h2>Drama Theatre 🍿</h2>
+        <p class="dashboard-subtitle">
+            Every situation has a plot. Every plot deserves an audience.
+        </p>
+    </div>
+
+    <div class="drama-intro">
+        <div>
+            <span class="theatre-icon">🎭</span>
+            <h3>Welcome to the chaos.</h3>
+            <p>
+                New episode? Unexpected plot twist?
+                Document everything. We're invested. 😭
+            </p>
+        </div>
+
+        <div class="episode-counter">
+            <span id="episode-count">0</span>
+            <p>EPISODES</p>
+        </div>
+    </div>
+
+    <div class="drama-form-panel">
+
+        <p class="eyebrow">THE NEXT EPISODE</p>
+        <h3>Submit the latest drama</h3>
+
+        <form id="drama-form">
+
+            <label for="episode-title">Episode title</label>
+            <input
+                type="text"
+                id="episode-title"
+                placeholder="e.g. The clueless guy strikes again..."
+                maxlength="70"
+                required
+            >
+
+            <label for="drama-category">Drama category</label>
+            <select id="drama-category" required>
+                <option value="Romance">💕 Romance</option>
+                <option value="Friendship">👯 Friendship</option>
+                <option value="Gym Gossip">💪 Gym Gossip</option>
+                <option value="Unexpected Chaos">💀 Unexpected Chaos</option>
+                <option value="Other">🎬 Other</option>
+            </select>
+
+            <label for="chaos-rating">How chaotic was it?</label>
+            <select id="chaos-rating" required>
+                <option value="1">1 🍿 - Mild entertainment</option>
+                <option value="2">2 🍿 - Getting interesting</option>
+                <option value="3">3 🍿 - Okay, I'm invested</option>
+                <option value="4">4 🍿 - ABSOLUTE CINEMA</option>
+                <option value="5">5 🍿 - HISTORICAL LEVELS OF CHAOS</option>
+            </select>
+
+            <label for="episode-commentary">Your commentary</label>
+            <textarea
+                id="episode-commentary"
+                placeholder="Okay but WHY would they do that 😭"
+                maxlength="500"
+                rows="4"
+                required
+            ></textarea>
+
+            <button type="submit" class="drama-submit">
+                🎬 ADD TO THE THEATRE
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="episode-archive">
+
+        <div class="archive-heading">
+            <div>
+                <p class="eyebrow">PREVIOUSLY ON...</p>
+                <h3>The Episode Archive</h3>
+            </div>
+
+            <span class="archive-label">YOUR COLLECTION</span>
+        </div>
+
+        <div id="episode-list" class="episode-list">
+
+            <div class="empty-episodes" id="empty-episodes">
+                <span>🍿</span>
+                <h3>It's suspiciously quiet...</h3>
+                <p>No drama episodes yet. The theatre is waiting.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+            <section class="quote-section">
+                <p class="eyebrow">A LITTLE REMINDER</p>
+                <h2>
+                    Main character energy.
+                    <span>Side quest levels of chaos.</span>
+                </h2>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>Made with 🖤 for Lynx.</p>
+            <p>© <span id="year"></span> LYNX'S UNIVERSE</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
